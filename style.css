@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calendar {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+#prevMonth, #nextMonth {
+    position: absolute;
+    top: 10px;
+    padding: 10px;
+    background-color: lightgreen;
+    color: green;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#prevMonth:hover, #nextMonth:hover {
+    filter: brightness(0.9);
+}
+
+#prevMonth {
+    left: 10px;
+}
+
+#nextMonth {
+    right: 10px;
+}
+
+#monthAndYear {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.days {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+
+.day {
+    width: 14.28%;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.weekend {
+    color: red;
+}
+
+.today {
+    background-color: lightblue;
+}
+
+button:focus {
+    outline: none;
+}
